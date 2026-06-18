@@ -82,7 +82,3 @@ export function AppSidebar() {
     </Sidebar>
   );
 }
-      </SidebarFooter>
-    </Sidebar>
-  );
-}
