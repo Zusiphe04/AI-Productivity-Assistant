@@ -104,7 +104,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <head>
         <HeadContent />
       </head>
@@ -125,10 +125,11 @@ function RootComponent() {
         <div className="flex min-h-screen w-full bg-background">
           <AppSidebar />
           <div className="flex flex-1 flex-col">
-            <header className="sticky top-0 z-10 flex h-14 items-center gap-3 border-b border-border bg-background/80 px-4 backdrop-blur-md">
+            <header className="sticky top-0 z-10 flex h-14 items-center gap-3 border-b border-border bg-background/70 px-4 backdrop-blur-md">
               <SidebarTrigger />
-              <div className="text-sm font-medium text-muted-foreground">
-                Worklytics — AI Workplace Productivity
+              <div className="flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+                <span className="inline-block h-1.5 w-1.5 rounded-full bg-primary" />
+                AI-generated content may require human review
               </div>
             </header>
             <main className="flex-1">
