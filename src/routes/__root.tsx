@@ -83,11 +83,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Lovable App" },
       { name: "description", content: "AI Workplace Productivity Assistant — generate emails, summarize meetings, plan tasks, research topics, and chat with AI." },
       { name: "author", content: "Worklytics" },
-      { property: "og:title", content: "Worklytics — AI Productivity" },
-      { property: "og:description", content: "Automate workplace tasks with AI: emails, meeting notes, task planning, research, and chat." },
+      { property: "og:title", content: "Lovable App" },
+      { property: "og:description", content: "AI Workplace Productivity Assistant — generate emails, summarize meetings, plan tasks, research topics, and chat with AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Lovable App" },
+      { name: "twitter:description", content: "AI Workplace Productivity Assistant — generate emails, summarize meetings, plan tasks, research topics, and chat with AI." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8ac5ae45-c9f6-417f-92a0-1475e8f338a7/id-preview-00922c98--0d40ee8f-efb2-43f7-84a1-ecd53d7d1be5.lovable.app-1781795230811.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8ac5ae45-c9f6-417f-92a0-1475e8f338a7/id-preview-00922c98--0d40ee8f-efb2-43f7-84a1-ecd53d7d1be5.lovable.app-1781795230811.png" },
     ],
     links: [
       {
